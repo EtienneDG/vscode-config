@@ -1,0 +1,70 @@
+{
+    "javascript.preferGoToSourceDefinition": true,
+    "typescript.preferGoToSourceDefinition": true,
+    "security.workspace.trust.untrustedFiles": "open",
+    "terminal.integrated.fontFamily": "MesloLGS NF",
+    "window.titleBarStyle": "custom",
+    "workbench.iconTheme": "vscode-icons",
+    "git.confirmSync": false,
+    "git.autofetch": true,
+    "git.enableSmartCommit": true,
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/.DS_Store": true,
+        "**/.git": true,
+        "**/.hg": true,
+        "**/.mypy_cache": true,
+        "**/.pytest_cache": true,
+        "**/.ruff_cache": true,
+        "**/.svn": true,
+        "**/CVS": true,
+        "**/node_modules": true,
+        "**/prvcore.egg-info": true,
+        "**/Thumbs.db": true
+    },
+    "playwright.reuseBrowser": true,
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "extensions.ignoreRecommendations": true,
+    "playwright.env": {
+        "PRV_ENV": "test",
+        "PRV_PLATFORM": "dev",
+        "DEBUG": "pw:webserver"
+    },
+    "scm.experimental.showHistoryGraph": true,
+    "python.analysis.supportRestructuredText": true,
+    "playwright.showTrace": false,
+    "git.replaceTagsWhenPull": true,
+    "workbench.externalBrowser": "firefox",
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "window.enableMenuBarMnemonics": false,
+    "editor.minimap.enabled": false,
+    "editor.fontSize": 13,
+    "python.analysis.includeAliasesFromUserFiles": true,
+    "ruff.nativeServer": "on",
+    "ruff.trace.server": "messages",
+    "ruff.logLevel": "info",
+    "vsicons.dontShowNewVersionMessage": true,
+    "[json]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.indentSize": "tabSize",
+        "editor.autoIndent": "full"
+    },
+    "workbench.startupEditor": "none",
+    "zenMode.centerLayout": true,
+    "workbench.editor.centeredLayoutAutoResize": false,
+    "go.toolsManagement.autoUpdate": true,
+    "chat.agent.enabled": true,
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "git.blame.editorDecoration.enabled": false,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "prettier.tabWidth": 4,
+    "python.defaultInterpreterPath": "/bin/python"
+}
